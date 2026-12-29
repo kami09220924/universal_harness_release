@@ -58,4 +58,5 @@ description: opencodeアダプタ（ツール名方言の読み替え・サブ�
 - `glob` は既定で隠しファイルを除外する。`.opencode` 等のドット始まりを探すときは `hidden: true` を必ず付ける。
 - shell は「実行」が目的のときだけ使う（テスト・ビルド・git・バージョン確認等）。閲覧・検索目的で shell に逃げない（許可プロンプトの原因にもなる）。
 - リポジトリ直下の `.ignore` が `vendor/`・`node_modules/`・`tmp/`・`logs/` 等を検索対象から除外する。除外は検索ノイズ防止のためのもので、明示パスの `read` は妨げない。
+- `.agents/rules/01` に定める「プロジェクト直下への無差別検索禁止」および「`docs/` での生 Grep 禁止（YAMLフロントマター狙い撃ち正規表現の必須化）」は組み込み `grep` ツール使用時も同様に適用し、`pattern` へ正本と同じ正規表現を、`path` へ対象サブディレクトリを指定すること。
 - 他クライアントへ移植する場合の対応: Claude Code は `Grep` / `Glob` / `Read`、Cursor は `grep_search` / `file_search` / `read_file` が同じ役割を担う。
