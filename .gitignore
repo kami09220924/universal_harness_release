@@ -1,0 +1,21 @@
+# ハーネス用シークレット・環境依存設定（パスワード・APIキーを含むため除外）
+harness_tools/config/app.ini
+harness_tools/assistance/db_doc_gen/db_doc_gen.ini
+harness_tools/assistance/doc_sync/doc_sync.ini
+
+# C# ビルド中間ファイル
+harness_tools/assistance/db_doc_gen/src/bin/
+harness_tools/assistance/db_doc_gen/src/obj/
+harness_tools/assistance/doc_sync/src/bin/
+harness_tools/assistance/doc_sync/src/obj/
+
+# Python キャッシュ・PyInstaller 一時ビルドディレクトリ
+__pycache__/
+*.py[cod]
+harness_tools/test_specs/tools/build_tmp/
+.pytest_cache/
+
+# doc_sync 実行時生成物（キュー・同期状態・エラーログ）
+harness_tools/assistance/doc_sync/queue/
+harness_tools/assistance/doc_sync/last_sync.json
+harness_tools/assistance/doc_sync/error.log

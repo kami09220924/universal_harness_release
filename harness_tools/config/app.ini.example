@@ -1,0 +1,53 @@
+; ==========================================================
+; 機密情報・環境依存設定ファイル（テンプレート）
+; コピーして同フォルダに app.ini を作成してください（app.ini は Git 管理対象外）
+; ==========================================================
+
+[database]
+; 使用するRDBMSに応じて driver を指定してください
+;   - PostgreSQL : pgsql     (標準ポート: 5432)
+;   - MySQL      : mysql     (標準ポート: 3306)
+;   - MariaDB    : mysql     (標準ポート: 3306 ※MySQL互換のため mysql を指定)
+;   - SQL Server : sqlserver (標準ポート: 1433)
+;   - SQLite     : sqlite    (host/port/user/password は空でOK)
+driver = pgsql
+
+; 接続先ホスト（SQLiteの場合は不要。SQL Serverの名前付きインスタンスは "localhost\SQLEXPRESS" のように指定）
+host = 127.0.0.1
+
+; ポート番号（SQLiteの場合は不要）
+port = 5432
+
+; データベース名（SQLiteの場合は .sqlite / .db ファイルへのパスを指定 例: ../../database/app.sqlite）
+dbname = app_db
+
+; スキーマ名（PostgreSQLは通常 "public"、SQL Serverは通常 "dbo"。MySQL/MariaDB/SQLiteでは無視されます）
+schema = public
+
+; 認証情報（SQLiteでは不要）
+user = postgres
+password = your_password
+
+; [SQL Server専用オプション]
+; Windows認証を使う場合は true（true時は user/password 無視）
+trusted_connection = false
+; ローカル環境等で自己署名証明書エラーが出る場合は true
+trust_server_certificate = true
+
+[vcs]
+; バージョン管理種別（auto: .svn / .git を自動判別 | svn | git）
+vcs_type = auto
+; svn.exe の絶対パス（空欄時は環境変数 PATH から起動。見つからない場合はエラー終了）
+svn_exe =
+; git.exe の絶対パス（空欄時は環境変数 PATH から起動。見つからない場合はエラー終了）
+git_exe =
+; SVNリポジトリURLの明示指定（空欄時はプロジェクトルートの .svn から自動取得）
+svn_url =
+; SVN認証情報（TortoiseSVN等のローカル認証キャッシュで通る場合は空欄でOK）
+svn_user =
+svn_password =
+; Git実行時に事前に git fetch を実行するか（true / false）
+git_fetch = false
+
+; [api]
+; 将来的に外部APIキー等を利用する補助ツールを追加した場合はここに追記

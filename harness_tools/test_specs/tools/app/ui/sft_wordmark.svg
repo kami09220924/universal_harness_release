@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 225 78"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="sft_wordmark.svg"
+   width="225"
+   height="78"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs3" />
+  <sodipodi:namedview
+     id="namedview3"
+     pagecolor="#000000"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.0125347"
+     inkscape:cx="169.68652"
+     inkscape:cy="46.458827"
+     inkscape:window-width="1280"
+     inkscape:window-height="953"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g3" />
+  <g
+     fill="#faf8f5"
+     id="g3">
+    <path
+       d="m 63.032331,6.2432432 c -24.395605,0 -41.412291,8.9656388 -43.972323,21.9871628 -0.903542,4.696287 1.80708,8.111768 8.131866,9.81951 10.842492,2.775078 23.492065,0.426934 27.407408,7.04443 3.614163,5.977093 -1.204721,11.313783 -11.444851,13.448459 -13.251932,2.775078 -24.696784,1.067337 -30.720391,-3.62895 L 0.98918918,61.53135 C 10.928139,70.070054 27.191874,74.552874 45.262692,72.631666 69.959477,70.070054 84.71731,59.610142 80.500787,46.58862 78.091344,39.117253 69.055936,34.634434 56.707543,32.499758 47.370955,30.792017 42.552069,28.870808 43.455611,25.24186 c 1.20472,-4.909756 9.637769,-7.898302 20.480259,-7.044432 9.63777,0.640404 16.564917,3.202014 19.877901,7.257899 L 96.162165,19.905169 C 88.030294,10.93953 77.488984,6.2432432 63.032331,6.2432432 Z"
+       id="path1"
+       style="stroke-width:1.2678" />
+    <path
+       d="m 98,11.96263 h 57.08108 v 10.915886 h -44.1918 V 72 H 98 Z"
+       id="path2"
+       style="stroke-width:0.915144" />
+    <path
+       d="m 147.46046,11.958373 69.35764,0.0085 -7.7e-4,10.915981 -26.33022,-0.0032 -0.005,49.121915 -8.99079,-0.0011 0.005,-49.121914 -34.03662,-0.0042 z"
+       id="path3"
+       style="stroke-width:0.764322"
+       inkscape:transform-center-x="-2.989685"
+       inkscape:transform-center-y="-0.32083451" />
+  </g>
+  <rect
+     x="112"
+     y="30"
+     width="36.162163"
+     height="12"
+     rx="0.78613394"
+     fill="#f4a261"
+     id="rect3"
+     style="stroke-width:0.886642" />
+</svg>
